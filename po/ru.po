@@ -19,18 +19,19 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ru\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gedit-plugins/issues\n"
-"POT-Creation-Date: 2022-08-01 15:09+0000\n"
-"PO-Revision-Date: 2022-08-09 15:50+1000\n"
+"Report-Msgid-Bugs-To: https://gedit-technology.github.io/apps/gedit/"
+"reporting-bugs.html\n"
+"POT-Creation-Date: 2024-06-26 18:17+0000\n"
+"PO-Revision-Date: 2024-06-29 12:55+1000\n"
 "Last-Translator: Ser82-png <asvmail.as@gmail.com>\n"
 "Language-Team: русский <gnome-cyr@gnome.org>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
-"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Poedit 2.3\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.0.1\n"
 
 #: plugins/bookmarks/bookmarks.plugin.desktop.in.in:5
 #: plugins/bookmarks/gedit-bookmarks.metainfo.xml.in:6
@@ -39,8 +40,8 @@ msgstr "Закладки"
 
 #: plugins/bookmarks/bookmarks.plugin.desktop.in.in:6
 #: plugins/bookmarks/gedit-bookmarks.metainfo.xml.in:7
-msgid "Easy document navigation with bookmarks"
-msgstr "Простое перемещение по документу с помощью закладок"
+msgid "Easy document navigation with bookmarks."
+msgstr "Простое перемещение по документу с помощью закладок."
 
 #: plugins/bookmarks/gedit-bookmarks-app-activatable.c:141
 msgid "Toggle Bookmark"
@@ -60,29 +61,20 @@ msgid "Bracket Completion"
 msgstr "Дополнение скобок"
 
 #: plugins/bracketcompletion/bracketcompletion.plugin.desktop.in.in:7
+#: plugins/bracketcompletion/gedit-bracketcompletion.metainfo.xml.in:7
 msgid "Automatically adds closing brackets."
 msgstr "Автоматическое добавление закрывающей скобки."
 
-#: plugins/bracketcompletion/gedit-bracketcompletion.metainfo.xml.in:7
-msgid "Automatically add a closing bracket when you insert one"
-msgstr "Автоматическое добавление закрывающей скобки если вы ввели открывающую"
-
-#: plugins/charmap/charmap/__init__.py:56
+#: plugins/charmap/charmap/__init__.py:57
 #: plugins/charmap/charmap.plugin.desktop.in.in:6
+#: plugins/charmap/gedit-charmap.metainfo.xml.in:6
 msgid "Character Map"
 msgstr "Таблица символов"
 
 #: plugins/charmap/charmap.plugin.desktop.in.in:7
+#: plugins/charmap/gedit-charmap.metainfo.xml.in:7
 msgid "Insert special characters just by clicking on them."
 msgstr "Вставка специальных символов простым нажатием."
-
-#: plugins/charmap/gedit-charmap.metainfo.xml.in:6
-msgid "Charmap"
-msgstr "Таблица символов"
-
-#: plugins/charmap/gedit-charmap.metainfo.xml.in:7
-msgid "Select characters from a character map"
-msgstr "Выбор символа из таблицы символов"
 
 #: plugins/codecomment/codecomment.plugin.desktop.in.in:6
 #: plugins/codecomment/gedit-codecomment.metainfo.xml.in:6
@@ -90,6 +82,7 @@ msgid "Code Comment"
 msgstr "Комментирование кода"
 
 #: plugins/codecomment/codecomment.plugin.desktop.in.in:7
+#: plugins/codecomment/gedit-codecomment.metainfo.xml.in:7
 msgid "Comment out or uncomment a selected block of code."
 msgstr "Комментирование выбранного блока кода."
 
@@ -101,15 +94,13 @@ msgstr "_Комментировать код"
 msgid "U_ncomment Code"
 msgstr "Рас_комментировать код"
 
-#: plugins/codecomment/gedit-codecomment.metainfo.xml.in:7
-msgid "Comment or uncomment blocks of code"
-msgstr "Комментирование или раскомментирование блоков кода"
-
 #: plugins/colorpicker/colorpicker.plugin.desktop.in.in:6
+#: plugins/colorpicker/gedit-colorpicker.metainfo.xml.in:6
 msgid "Color Picker"
 msgstr "Палитра цветов"
 
 #: plugins/colorpicker/colorpicker.plugin.desktop.in.in:7
+#: plugins/colorpicker/gedit-colorpicker.metainfo.xml.in:7
 msgid "Pick a color from a dialog and insert its hexadecimal representation."
 msgstr "Выбор цвета и вставка его шестнадцатиричного представления."
 
@@ -121,140 +112,15 @@ msgstr "Выбрать _цвет…"
 msgid "Pick Color"
 msgstr "Выбрать цвет"
 
-#: plugins/colorpicker/gedit-colorpicker.metainfo.xml.in:6
-msgid "Color picker"
-msgstr "Выбор цвета"
-
-#: plugins/colorpicker/gedit-colorpicker.metainfo.xml.in:7
-msgid "Select and insert a color from a dialog (for HTML, CSS, PHP)"
-msgstr "Выбор и вставка цвета из диалогового окна (для HTML, CSS, PHP)"
-
-#: plugins/colorschemer/colorschemer.plugin.desktop.in.in:6
-#: plugins/colorschemer/gedit-colorschemer.metainfo.xml.in:6
-#: plugins/colorschemer/schemer/__init__.py:50
-#: plugins/colorschemer/schemer.ui:20
-msgid "Color Scheme Editor"
-msgstr "Редактор цветовой схемы"
-
-#: plugins/colorschemer/colorschemer.plugin.desktop.in.in:7
-msgid "Source code color scheme editor"
-msgstr "Редактор цветовой схемы исходного кода"
-
-#: plugins/colorschemer/gedit-colorschemer.metainfo.xml.in:7
-msgid "Create and edit the color scheme used for syntax highlighting"
-msgstr "Создание и редактирование цветовой схемы для подсветки синтаксиса"
-
-#: plugins/colorschemer/schemer/schemer.py:271
-#: plugins/colorschemer/schemer/schemer.py:318
-msgid "There was a problem saving the scheme"
-msgstr "Возникла проблема с сохранением схемы"
-
-#: plugins/colorschemer/schemer/schemer.py:272
-msgid ""
-"You have chosen to create a new scheme\n"
-"but the Name or ID you are using is being used already.\n"
-"\n"
-"Please make sure to choose a Name and ID that are not already in use.\n"
-msgstr ""
-"Вы выбрали создание новой схемы\n"
-"но имя или ID, выбранный вами, уже используется.\n"
-"\n"
-"Пожалуйста, убедитесь, что вы выбрали имя и ID, которые ещё не "
-"используются.\n"
-
-#: plugins/colorschemer/schemer/schemer.py:319
-msgid ""
-"You do not have permission to overwrite the scheme you have chosen.\n"
-"Instead a copy will be created.\n"
-"\n"
-"Please make sure to choose a Name and ID that are not already in use.\n"
-msgstr ""
-"У вас нет полномочий для перезаписи выбранной схемы.\n"
-"Вместо этого будет создана копия.\n"
-"\n"
-"Пожалуйста, убедитесь, что вы выбрали имя и ID, которые ещё не "
-"используются.\n"
-
-#. there must have been some conflict, since it opened the wrong file
-#: plugins/colorschemer/schemer/schemer.py:378
-msgid "There was a problem opening the file"
-msgstr "Возникла проблема при открытии файла"
-
-#: plugins/colorschemer/schemer/schemer.py:379
-msgid "You appear to have schemes with the same IDs in different directories\n"
-msgstr "Похоже, у вас есть схемы с одинаковыми ID в разных каталогах\n"
-
-#: plugins/colorschemer/schemer.ui:137 plugins/colorschemer/schemer.ui:138
-msgid "Bold"
-msgstr "Жирный"
-
-#: plugins/colorschemer/schemer.ui:160 plugins/colorschemer/schemer.ui:161
-msgid "Italic"
-msgstr "Курсив"
-
-#: plugins/colorschemer/schemer.ui:183 plugins/colorschemer/schemer.ui:184
-msgid "Underline"
-msgstr "Подчёркнутый"
-
-#: plugins/colorschemer/schemer.ui:206 plugins/colorschemer/schemer.ui:207
-msgid "Strikethrough"
-msgstr "Перечёркнутый"
-
-#: plugins/colorschemer/schemer.ui:243
-msgid "Pick the background color"
-msgstr "Выбрать цвет фона"
-
-#: plugins/colorschemer/schemer.ui:259
-msgid "Pick the foreground color"
-msgstr "Выбрать цвет переднего плана"
-
-#: plugins/colorschemer/schemer.ui:270
-msgid "_Background"
-msgstr "_Фон"
-
-#: plugins/colorschemer/schemer.ui:288
-msgid "_Foreground"
-msgstr "_Передний план"
-
-#: plugins/colorschemer/schemer.ui:341
-msgid "_Clear"
-msgstr "_Очистить"
-
-#: plugins/colorschemer/schemer.ui:383
-msgid "Name"
-msgstr "Имя"
-
-#: plugins/colorschemer/schemer.ui:408
-msgid "ID"
-msgstr "ID"
-
-#: plugins/colorschemer/schemer.ui:433
-msgid "Description"
-msgstr "Описание"
-
-#: plugins/colorschemer/schemer.ui:459
-msgid "Author"
-msgstr "Автор"
-
-#: plugins/colorschemer/schemer.ui:503
-msgid "Sample"
-msgstr "Пример"
-
 #: plugins/drawspaces/drawspaces.plugin.desktop.in.in:5
+#: plugins/drawspaces/gedit-drawspaces.metainfo.xml.in:6
 msgid "Draw Spaces"
 msgstr "Отображение пробелов"
 
 #: plugins/drawspaces/drawspaces.plugin.desktop.in.in:6
-msgid "Draw spaces and tabs"
-msgstr "Показать пробелы и символы табуляции"
-
-#: plugins/drawspaces/gedit-drawspaces.metainfo.xml.in:6
-msgid "Draw spaces"
-msgstr "Отображение пробелов"
-
 #: plugins/drawspaces/gedit-drawspaces.metainfo.xml.in:7
-msgid "Draw Spaces and Tabs"
-msgstr "Показать пробелы и символы табуляции"
+msgid "Draw spaces and tabs."
+msgstr "Показать пробелы и символы табуляции."
 
 #: plugins/git/gedit-git.metainfo.xml.in:6
 #: plugins/git/git.plugin.desktop.in.in:6
@@ -262,16 +128,9 @@ msgid "Git"
 msgstr "Git"
 
 #: plugins/git/gedit-git.metainfo.xml.in:7
-msgid ""
-"Use git information to display which lines and files changed since last "
-"commit"
-msgstr ""
-"Использование информации git для отображения строк и файлов изменённых с "
-"последнего коммита"
-
 #: plugins/git/git.plugin.desktop.in.in:7
-msgid "Highlight lines that have been changed since the last commit"
-msgstr "Подсветка строк которые изменились с последнего коммита"
+msgid "Highlight lines that have been changed since the last commit."
+msgstr "Подсветка строк которые изменились с последнего коммита."
 
 #: plugins/joinlines/gedit-joinlines.metainfo.xml.in:6
 #: plugins/joinlines/joinlines.plugin.desktop.in.in:6
@@ -279,12 +138,9 @@ msgid "Join/Split Lines"
 msgstr "Объединение и разбивка строк"
 
 #: plugins/joinlines/gedit-joinlines.metainfo.xml.in:7
-msgid "Join or split multiple lines through Ctrl+J and Ctrl+Shift+J"
-msgstr "Объединение и разбивка строк с помощью Ctrl+J и Ctrl+Shift+J"
-
 #: plugins/joinlines/joinlines.plugin.desktop.in.in:7
-msgid "Join several lines or split long ones"
-msgstr "Объединение нескольких строк текста и разбивка длинных строк"
+msgid "Join several lines or split long ones."
+msgstr "Объединение нескольких строк текста и разбивка длинных строк."
 
 #: plugins/joinlines/joinlines.py:111
 msgid "_Join Lines"
@@ -295,22 +151,19 @@ msgid "_Split Lines"
 msgstr "Ра_збить строки"
 
 #: plugins/multiedit/gedit-multiedit.metainfo.xml.in:6
-msgid "Multi edit"
+#: plugins/multiedit/multiedit.plugin.desktop.in.in:6
+msgid "Multi Edit"
 msgstr "Мульти-редактирование"
 
 #: plugins/multiedit/gedit-multiedit.metainfo.xml.in:7
 #: plugins/multiedit/multiedit.plugin.desktop.in.in:7
-msgid "Edit document in multiple places at once"
-msgstr "Редактирование документа в нескольких местах одновременно"
+msgid "Edit document in multiple places at once."
+msgstr "Редактирование документа в нескольких местах одновременно."
 
 #: plugins/multiedit/multiedit/appactivatable.py:44
 #: plugins/multiedit/multiedit/viewactivatable.py:1351
 msgid "Multi Edit Mode"
 msgstr "Режим мульти-редактирования"
-
-#: plugins/multiedit/multiedit.plugin.desktop.in.in:6
-msgid "Multi Edit"
-msgstr "Мульти-редактирование"
 
 #: plugins/multiedit/multiedit/viewactivatable.py:317
 msgid "Added edit point…"
@@ -388,8 +241,8 @@ msgid "Session Saver"
 msgstr "Сохранение сеанса"
 
 #: plugins/sessionsaver/sessionsaver.plugin.desktop.in.in:7
-msgid "Save and restore your working sessions"
-msgstr "Сохранение и восстановление сеансов работы"
+msgid "Save and restore your working sessions."
+msgstr "Сохранение и восстановление сеансов работы."
 
 #: plugins/sessionsaver/sessionsaver/ui/sessionsaver.ui:8
 msgid "Save session"
@@ -409,40 +262,19 @@ msgid "Smart Spaces"
 msgstr "Умные пробелы"
 
 #: plugins/smartspaces/gedit-smartspaces.metainfo.xml.in:7
-msgid "Allow to unindent like if you were using tabs while you’re using spaces"
-msgstr ""
-"Делает отступ при использовании пробелов таким, как если бы вы использовали "
-"табуляцию"
-
 #: plugins/smartspaces/smartspaces.plugin.desktop.in.in:6
 msgid "Forget you’re not using tabulations."
 msgstr "Забудьте о том, что вы не пользуетесь табуляцией."
 
-#: plugins/synctex/gedit-synctex.metainfo.xml.in:6
-#: plugins/synctex/synctex.plugin.desktop.in.in:6
-msgid "SyncTeX"
-msgstr "SyncTeX"
-
-#: plugins/synctex/gedit-synctex.metainfo.xml.in:7
-msgid "Synchronize between LaTeX and PDF with gedit and evince"
-msgstr "Синхронизация между LaTeX и PDF с помощью gedit и evince"
-
-#: plugins/synctex/synctex.plugin.desktop.in.in:7
-msgid "Synchronize between LaTeX and PDF with gedit and evince."
-msgstr "Синхронизация между LaTeX и PDF с помощью gedit и evince."
-
-#: plugins/synctex/synctex/synctex.py:342
-msgid "Forward Search"
-msgstr "Прямой поиск"
-
 #: plugins/terminal/gedit-terminal.metainfo.xml.in:6
-#: plugins/terminal/terminal.py:313
-msgid "Terminal"
-msgstr "Терминал"
+#: plugins/terminal/terminal.plugin.desktop.in.in:6
+msgid "Embedded Terminal"
+msgstr "Встроенный терминал"
 
 #: plugins/terminal/gedit-terminal.metainfo.xml.in:7
-msgid "A simple terminal widget accessible from the bottom panel"
-msgstr "Простой доступ к терминалу на нижней панели"
+#: plugins/terminal/terminal.plugin.desktop.in.in:7
+msgid "Embed a terminal in the bottom panel."
+msgstr "Добавление окна терминала на нижнюю панель."
 
 #: plugins/terminal/org.gnome.gedit.plugins.terminal.gschema.xml:16
 msgid "Whether to silence terminal bell"
@@ -603,26 +435,23 @@ msgstr "Шрифт"
 msgid "A Pango font name. Examples are “Sans 12” or “Monospace Bold 14”."
 msgstr "Название Pango-шрифта. Например: «Sans 12» или «Monospace Bold 14»."
 
-#: plugins/terminal/terminal.plugin.desktop.in.in:6
-msgid "Embedded Terminal"
-msgstr "Встроенный терминал"
+#: plugins/terminal/terminal.py:342
+msgid "Terminal"
+msgstr "Терминал"
 
-#: plugins/terminal/terminal.plugin.desktop.in.in:7
-msgid "Embed a terminal in the bottom pane."
-msgstr "Добавление окна терминала на нижнюю панель."
-
-#: plugins/terminal/terminal.py:334
+#: plugins/terminal/terminal.py:365
 msgid "C_hange Directory"
 msgstr "_Сменить каталог"
 
 #: plugins/textsize/gedit-textsize.metainfo.xml.in:6
-msgid "Text size"
+#: plugins/textsize/textsize.plugin.desktop.in.in:6
+msgid "Text Size"
 msgstr "Размер текста"
 
 #: plugins/textsize/gedit-textsize.metainfo.xml.in:7
 #: plugins/textsize/textsize.plugin.desktop.in.in:7
-msgid "Easily increase and decrease the text size"
-msgstr "Простое увеличение и уменьшение размеров текста"
+msgid "Easily increase and decrease the text size."
+msgstr "Простое увеличение и уменьшение размеров текста."
 
 #: plugins/textsize/textsize/__init__.py:53
 msgid "_Normal size"
@@ -636,10 +465,6 @@ msgstr "У_меньшить текст"
 msgid "_Larger Text"
 msgstr "У_величить текст"
 
-#: plugins/textsize/textsize.plugin.desktop.in.in:6
-msgid "Text Size"
-msgstr "Размер текста"
-
 #: plugins/wordcompletion/gedit-word-completion-configure.ui:18
 msgid "Interactive completion"
 msgstr "Интерактивное автодополнение"
@@ -649,13 +474,16 @@ msgid "Minimum word size:"
 msgstr "Минимальный размер слова:"
 
 #: plugins/wordcompletion/gedit-wordcompletion.metainfo.xml.in:6
-msgid "Word completion"
+#: plugins/wordcompletion/wordcompletion.plugin.desktop.in.in:5
+msgid "Word Completion"
 msgstr "Дополнение слов"
 
 #: plugins/wordcompletion/gedit-wordcompletion.metainfo.xml.in:7
-msgid ""
-"Propose automatic completion using words already present in the document"
-msgstr "Автодополнение на основе слов присутствующих в тексте"
+#: plugins/wordcompletion/wordcompletion.plugin.desktop.in.in:6
+msgid "Auto-completion using words already present in open documents."
+msgstr ""
+"Автоматическое дополнение на основе слов, присутствующих в открытых "
+"документах."
 
 #: plugins/wordcompletion/gedit-word-completion-plugin.c:181
 msgid "Document Words"
@@ -677,13 +505,158 @@ msgstr "Минимальный размер слова"
 msgid "The minimum word size to complete."
 msgstr "Минимальный размер слова для дополнения."
 
-#: plugins/wordcompletion/wordcompletion.plugin.desktop.in.in:5
-msgid "Word Completion"
-msgstr "Дополнение слов"
+#~ msgid "Automatically add a closing bracket when you insert one"
+#~ msgstr ""
+#~ "Автоматическое добавление закрывающей скобки если вы ввели открывающую"
 
-#: plugins/wordcompletion/wordcompletion.plugin.desktop.in.in:6
-msgid "Word completion using the completion framework"
-msgstr "Дополнение слов с помощью каркаса дополнений"
+#~ msgid "Charmap"
+#~ msgstr "Таблица символов"
+
+#~ msgid "Select characters from a character map"
+#~ msgstr "Выбор символа из таблицы символов"
+
+#~ msgid "Comment or uncomment blocks of code"
+#~ msgstr "Комментирование или раскомментирование блоков кода"
+
+#~ msgid "Color picker"
+#~ msgstr "Выбор цвета"
+
+#~ msgid "Select and insert a color from a dialog (for HTML, CSS, PHP)"
+#~ msgstr "Выбор и вставка цвета из диалогового окна (для HTML, CSS, PHP)"
+
+#~ msgid "Color Scheme Editor"
+#~ msgstr "Редактор цветовой схемы"
+
+#~ msgid "Source code color scheme editor"
+#~ msgstr "Редактор цветовой схемы исходного кода"
+
+#~ msgid "Create and edit the color scheme used for syntax highlighting"
+#~ msgstr "Создание и редактирование цветовой схемы для подсветки синтаксиса"
+
+#~ msgid "There was a problem saving the scheme"
+#~ msgstr "Возникла проблема с сохранением схемы"
+
+#~ msgid ""
+#~ "You have chosen to create a new scheme\n"
+#~ "but the Name or ID you are using is being used already.\n"
+#~ "\n"
+#~ "Please make sure to choose a Name and ID that are not already in use.\n"
+#~ msgstr ""
+#~ "Вы выбрали создание новой схемы\n"
+#~ "но имя или ID, выбранный вами, уже используется.\n"
+#~ "\n"
+#~ "Пожалуйста, убедитесь, что вы выбрали имя и ID, которые ещё не "
+#~ "используются.\n"
+
+#~ msgid ""
+#~ "You do not have permission to overwrite the scheme you have chosen.\n"
+#~ "Instead a copy will be created.\n"
+#~ "\n"
+#~ "Please make sure to choose a Name and ID that are not already in use.\n"
+#~ msgstr ""
+#~ "У вас нет полномочий для перезаписи выбранной схемы.\n"
+#~ "Вместо этого будет создана копия.\n"
+#~ "\n"
+#~ "Пожалуйста, убедитесь, что вы выбрали имя и ID, которые ещё не "
+#~ "используются.\n"
+
+#~ msgid "There was a problem opening the file"
+#~ msgstr "Возникла проблема при открытии файла"
+
+#~ msgid ""
+#~ "You appear to have schemes with the same IDs in different directories\n"
+#~ msgstr "Похоже, у вас есть схемы с одинаковыми ID в разных каталогах\n"
+
+#~ msgid "Bold"
+#~ msgstr "Жирный"
+
+#~ msgid "Italic"
+#~ msgstr "Курсив"
+
+#~ msgid "Underline"
+#~ msgstr "Подчёркнутый"
+
+#~ msgid "Strikethrough"
+#~ msgstr "Перечёркнутый"
+
+#~ msgid "Pick the background color"
+#~ msgstr "Выбрать цвет фона"
+
+#~ msgid "Pick the foreground color"
+#~ msgstr "Выбрать цвет переднего плана"
+
+#~ msgid "_Background"
+#~ msgstr "_Фон"
+
+#~ msgid "_Foreground"
+#~ msgstr "_Передний план"
+
+#~ msgid "_Clear"
+#~ msgstr "_Очистить"
+
+#~ msgid "Name"
+#~ msgstr "Имя"
+
+#~ msgid "ID"
+#~ msgstr "ID"
+
+#~ msgid "Description"
+#~ msgstr "Описание"
+
+#~ msgid "Author"
+#~ msgstr "Автор"
+
+#~ msgid "Sample"
+#~ msgstr "Пример"
+
+#~ msgid "Draw spaces"
+#~ msgstr "Отображение пробелов"
+
+#~ msgid "Draw Spaces and Tabs"
+#~ msgstr "Показать пробелы и символы табуляции"
+
+#~ msgid ""
+#~ "Use git information to display which lines and files changed since last "
+#~ "commit"
+#~ msgstr ""
+#~ "Использование информации git для отображения строк и файлов изменённых с "
+#~ "последнего коммита"
+
+#~ msgid "Join or split multiple lines through Ctrl+J and Ctrl+Shift+J"
+#~ msgstr "Объединение и разбивка строк с помощью Ctrl+J и Ctrl+Shift+J"
+
+#~ msgid "Multi edit"
+#~ msgstr "Мульти-редактирование"
+
+#~ msgid ""
+#~ "Allow to unindent like if you were using tabs while you’re using spaces"
+#~ msgstr ""
+#~ "Делает отступ при использовании пробелов таким, как если бы вы "
+#~ "использовали табуляцию"
+
+#~ msgid "SyncTeX"
+#~ msgstr "SyncTeX"
+
+#~ msgid "Synchronize between LaTeX and PDF with gedit and evince"
+#~ msgstr "Синхронизация между LaTeX и PDF с помощью gedit и evince"
+
+#~ msgid "Synchronize between LaTeX and PDF with gedit and evince."
+#~ msgstr "Синхронизация между LaTeX и PDF с помощью gedit и evince."
+
+#~ msgid "Forward Search"
+#~ msgstr "Прямой поиск"
+
+#~ msgid "A simple terminal widget accessible from the bottom panel"
+#~ msgstr "Простой доступ к терминалу на нижней панели"
+
+#~ msgid "Text size"
+#~ msgstr "Размер текста"
+
+#~ msgid "Word completion"
+#~ msgstr "Дополнение слов"
+
+#~ msgid "Word completion using the completion framework"
+#~ msgstr "Дополнение слов с помощью каркаса дополнений"
 
 #~ msgid "Commander Mode"
 #~ msgstr "Режим командного интерпретатора"
