@@ -6,14 +6,15 @@
 # Gil 'Dolfin' Osher <dolfin@rpg.org.il>, 2003.
 # Gil Osher <dolfin@rpg.org.il>, 2004.
 # Yaron Shahrabani <sh.yaron@gmail.com>, 2010.
-# Yosef Or Boczko <yoseforb@gmail.com>, 2013-2022.
+# Yosef Or Boczko <yoseforb@gmail.com>, 2013-2024.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gedit.HEAD.he\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gedit-plugins/issues\n"
-"POT-Creation-Date: 2022-07-18 05:15+0000\n"
-"PO-Revision-Date: 2022-08-18 20:47+0300\n"
+"Report-Msgid-Bugs-To: https://gedit-technology.github.io/apps/gedit/"
+"reporting-bugs.html\n"
+"POT-Creation-Date: 2024-06-26 18:17+0000\n"
+"PO-Revision-Date: 2024-07-04 09:56+0300\n"
 "Last-Translator: Yosef Or Boczko <yoseforb@gmail.com>\n"
 "Language-Team: Hebrew <yoseforb@gmail.com>\n"
 "Language: he\n"
@@ -21,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
-"X-Generator: Gtranslator 40.0\n"
+"X-Generator: Gtranslator 46.1\n"
 
 #: plugins/bookmarks/bookmarks.plugin.desktop.in.in:5
 #: plugins/bookmarks/gedit-bookmarks.metainfo.xml.in:6
@@ -30,20 +31,18 @@ msgstr "סימניות"
 
 #: plugins/bookmarks/bookmarks.plugin.desktop.in.in:6
 #: plugins/bookmarks/gedit-bookmarks.metainfo.xml.in:7
-msgid "Easy document navigation with bookmarks"
-msgstr "ניווט פשוט במסמכים עם סימניות"
+msgid "Easy document navigation with bookmarks."
+msgstr "ניווט פשוט במסמכים עם סימניות."
 
 #: plugins/bookmarks/gedit-bookmarks-app-activatable.c:141
 msgid "Toggle Bookmark"
 msgstr "החלפת מצב סימון"
 
 #: plugins/bookmarks/gedit-bookmarks-app-activatable.c:145
-#| msgid "Goto Next Bookmark"
 msgid "Go to Next Bookmark"
 msgstr "מעבר לסימנייה הבאה"
 
 #: plugins/bookmarks/gedit-bookmarks-app-activatable.c:149
-#| msgid "Goto Previous Bookmark"
 msgid "Go to Previous Bookmark"
 msgstr "מעבר לסימנייה הקודמת"
 
@@ -53,29 +52,20 @@ msgid "Bracket Completion"
 msgstr "התאמת סוגריים"
 
 #: plugins/bracketcompletion/bracketcompletion.plugin.desktop.in.in:7
+#: plugins/bracketcompletion/gedit-bracketcompletion.metainfo.xml.in:7
 msgid "Automatically adds closing brackets."
 msgstr "הוספת סוגר לסגירה."
 
-#: plugins/bracketcompletion/gedit-bracketcompletion.metainfo.xml.in:7
-msgid "Automatically add a closing bracket when you insert one"
-msgstr "הוספה אוטומטית של סוגר סוגר כאשר אחד מוכנס"
-
-#: plugins/charmap/charmap/__init__.py:56
+#: plugins/charmap/charmap/__init__.py:57
 #: plugins/charmap/charmap.plugin.desktop.in.in:6
+#: plugins/charmap/gedit-charmap.metainfo.xml.in:6
 msgid "Character Map"
 msgstr "מפת תווים"
 
 #: plugins/charmap/charmap.plugin.desktop.in.in:7
+#: plugins/charmap/gedit-charmap.metainfo.xml.in:7
 msgid "Insert special characters just by clicking on them."
 msgstr "הוספת תווים מיוחדים פשוט על ידי לחיצה עליהם"
-
-#: plugins/charmap/gedit-charmap.metainfo.xml.in:6
-msgid "Charmap"
-msgstr "מפת תווים"
-
-#: plugins/charmap/gedit-charmap.metainfo.xml.in:7
-msgid "Select characters from a character map"
-msgstr "בחירת תווים ממפת תווים"
 
 #: plugins/codecomment/codecomment.plugin.desktop.in.in:6
 #: plugins/codecomment/gedit-codecomment.metainfo.xml.in:6
@@ -83,6 +73,7 @@ msgid "Code Comment"
 msgstr "הערת קוד"
 
 #: plugins/codecomment/codecomment.plugin.desktop.in.in:7
+#: plugins/codecomment/gedit-codecomment.metainfo.xml.in:7
 msgid "Comment out or uncomment a selected block of code."
 msgstr "סימון או ביטול סימון כהערה למקטע קוד נבחר."
 
@@ -94,15 +85,13 @@ msgstr "סימון קוד כה_ערה"
 msgid "U_ncomment Code"
 msgstr "_ביטול סימון קוד כהערה"
 
-#: plugins/codecomment/gedit-codecomment.metainfo.xml.in:7
-msgid "Comment or uncomment blocks of code"
-msgstr "סימון או ביטול סימון כהערה של קוד"
-
 #: plugins/colorpicker/colorpicker.plugin.desktop.in.in:6
+#: plugins/colorpicker/gedit-colorpicker.metainfo.xml.in:6
 msgid "Color Picker"
 msgstr "בוחר צבעים"
 
 #: plugins/colorpicker/colorpicker.plugin.desktop.in.in:7
+#: plugins/colorpicker/gedit-colorpicker.metainfo.xml.in:7
 msgid "Pick a color from a dialog and insert its hexadecimal representation."
 msgstr "נא לבחור בצבע מתיבת הדו־שיח ולהוסיף את הייצוג ההקסדצימלי שלו."
 
@@ -114,139 +103,15 @@ msgstr "בחירת _צבע…"
 msgid "Pick Color"
 msgstr "בחירת צבע"
 
-#: plugins/colorpicker/gedit-colorpicker.metainfo.xml.in:6
-msgid "Color picker"
-msgstr "בוחר צבע"
-
-#: plugins/colorpicker/gedit-colorpicker.metainfo.xml.in:7
-msgid "Select and insert a color from a dialog (for HTML, CSS, PHP)"
-msgstr "בחירה והכנסת צבא מתיבת דו־שיח (עבור HTML, CSS, PHP)"
-
-#: plugins/colorschemer/colorschemer.plugin.desktop.in.in:6
-#: plugins/colorschemer/gedit-colorschemer.metainfo.xml.in:6
-#: plugins/colorschemer/schemer/__init__.py:50
-#: plugins/colorschemer/schemer.ui:20
-msgid "Color Scheme Editor"
-msgstr "עורך ערכת צבע"
-
-#: plugins/colorschemer/colorschemer.plugin.desktop.in.in:7
-msgid "Source code color scheme editor"
-msgstr "עורך ערכת צבעי קוד מקור"
-
-#: plugins/colorschemer/gedit-colorschemer.metainfo.xml.in:7
-msgid "Create and edit the color scheme used for syntax highlighting"
-msgstr "יצירה ועריכת ערכת צבעים המשמשת עבור הדגשת תחביר"
-
-#: plugins/colorschemer/schemer/schemer.py:271
-#: plugins/colorschemer/schemer/schemer.py:318
-msgid "There was a problem saving the scheme"
-msgstr "ישנה בעיה בשמירה הערכה"
-
-#: plugins/colorschemer/schemer/schemer.py:272
-msgid ""
-"You have chosen to create a new scheme\n"
-"but the Name or ID you are using is being used already.\n"
-"\n"
-"Please make sure to choose a Name and ID that are not already in use.\n"
-msgstr ""
-"בחרת ליצור ערכה חדשה,\n"
-"אך השם או המזהה שבחרת כבר נמצאים בשימוש.\n"
-"\n"
-"נא לוודא בחירת שם ומזהה שאינם בשימוש.\n"
-
-#: plugins/colorschemer/schemer/schemer.py:319
-msgid ""
-"You do not have permission to overwrite the scheme you have chosen.\n"
-"Instead a copy will be created.\n"
-"\n"
-"Please make sure to choose a Name and ID that are not already in use.\n"
-msgstr ""
-"אין לך את ההרשאות לדרוס את הערכה הנבחרת.\n"
-"במקום זאת יווצר עותק לערכה.\n"
-"\n"
-"נא לוודא בחירת שם ומזהה שאינם בשימוש.\n"
-
-#. there must have been some conflict, since it opened the wrong file
-#: plugins/colorschemer/schemer/schemer.py:378
-msgid "There was a problem opening the file"
-msgstr "ארעה שגיאה בפתיחת הקובץ"
-
-#: plugins/colorschemer/schemer/schemer.py:379
-msgid "You appear to have schemes with the same IDs in different directories\n"
-msgstr "נראה כי יש לך ערכות עם אותו מזהה בתיקיות שונות\n"
-
-#: plugins/colorschemer/schemer.ui:137 plugins/colorschemer/schemer.ui:138
-msgid "Bold"
-msgstr "מודגש"
-
-#: plugins/colorschemer/schemer.ui:160 plugins/colorschemer/schemer.ui:161
-msgid "Italic"
-msgstr "נטוי"
-
-#: plugins/colorschemer/schemer.ui:183 plugins/colorschemer/schemer.ui:184
-msgid "Underline"
-msgstr "קו תחתי"
-
-#: plugins/colorschemer/schemer.ui:206 plugins/colorschemer/schemer.ui:207
-msgid "Strikethrough"
-msgstr "קו חותך"
-
-#: plugins/colorschemer/schemer.ui:243
-msgid "Pick the background color"
-msgstr "בחירת צבע הרקע"
-
-#: plugins/colorschemer/schemer.ui:259
-msgid "Pick the foreground color"
-msgstr "בחירת צבע החזית"
-
-#: plugins/colorschemer/schemer.ui:270
-msgid "_Background"
-msgstr "_רקע"
-
-#: plugins/colorschemer/schemer.ui:288
-msgid "_Foreground"
-msgstr "_חזית"
-
-#: plugins/colorschemer/schemer.ui:341
-#| msgid "_Clear "
-msgid "_Clear"
-msgstr "_ניקוי"
-
-#: plugins/colorschemer/schemer.ui:383
-msgid "Name"
-msgstr "שם"
-
-#: plugins/colorschemer/schemer.ui:408
-msgid "ID"
-msgstr "מזהה"
-
-#: plugins/colorschemer/schemer.ui:433
-msgid "Description"
-msgstr "תיאור"
-
-#: plugins/colorschemer/schemer.ui:459
-msgid "Author"
-msgstr "יוצר"
-
-#: plugins/colorschemer/schemer.ui:503
-msgid "Sample"
-msgstr "דוגמה"
-
 #: plugins/drawspaces/drawspaces.plugin.desktop.in.in:5
+#: plugins/drawspaces/gedit-drawspaces.metainfo.xml.in:6
 msgid "Draw Spaces"
 msgstr "ציור רווחים"
 
 #: plugins/drawspaces/drawspaces.plugin.desktop.in.in:6
-msgid "Draw spaces and tabs"
-msgstr "ציור רווחים וטאבים"
-
-#: plugins/drawspaces/gedit-drawspaces.metainfo.xml.in:6
-msgid "Draw spaces"
-msgstr "ציור רווחים"
-
 #: plugins/drawspaces/gedit-drawspaces.metainfo.xml.in:7
-msgid "Draw Spaces and Tabs"
-msgstr "ציור רווחים וטאבים"
+msgid "Draw spaces and tabs."
+msgstr "ציור רווחים וטאבים."
 
 #: plugins/git/gedit-git.metainfo.xml.in:6
 #: plugins/git/git.plugin.desktop.in.in:6
@@ -254,14 +119,9 @@ msgid "Git"
 msgstr "Git"
 
 #: plugins/git/gedit-git.metainfo.xml.in:7
-msgid ""
-"Use git information to display which lines and files changed since last "
-"commit"
-msgstr "שימוש במידע git להצגת שורות וקבצים ששונו מההגשה האחרונה"
-
 #: plugins/git/git.plugin.desktop.in.in:7
-msgid "Highlight lines that have been changed since the last commit"
-msgstr "הדגשת שורות ששונו מאז ה־commit האחרון"
+msgid "Highlight lines that have been changed since the last commit."
+msgstr "הדגשת שורות ששונו מאז ה־commit האחרון."
 
 #: plugins/joinlines/gedit-joinlines.metainfo.xml.in:6
 #: plugins/joinlines/joinlines.plugin.desktop.in.in:6
@@ -269,12 +129,9 @@ msgid "Join/Split Lines"
 msgstr "צירוף/פיצול שורות"
 
 #: plugins/joinlines/gedit-joinlines.metainfo.xml.in:7
-msgid "Join or split multiple lines through Ctrl+J and Ctrl+Shift+J"
-msgstr "צירוף או פיצול שורות מרובות באמצעות Ctrl+J ו־Ctrl+Shift+J"
-
 #: plugins/joinlines/joinlines.plugin.desktop.in.in:7
-msgid "Join several lines or split long ones"
-msgstr "צירוף מספר שורות או פיצול שורות ארוכות"
+msgid "Join several lines or split long ones."
+msgstr "צירוף מספר שורות או פיצול שורות ארוכות."
 
 #: plugins/joinlines/joinlines.py:111
 msgid "_Join Lines"
@@ -285,22 +142,19 @@ msgid "_Split Lines"
 msgstr "פי_צול שורות"
 
 #: plugins/multiedit/gedit-multiedit.metainfo.xml.in:6
-msgid "Multi edit"
+#: plugins/multiedit/multiedit.plugin.desktop.in.in:6
+msgid "Multi Edit"
 msgstr "עריכה מרובה"
 
 #: plugins/multiedit/gedit-multiedit.metainfo.xml.in:7
 #: plugins/multiedit/multiedit.plugin.desktop.in.in:7
-msgid "Edit document in multiple places at once"
-msgstr "עריכת מסמך במספר מקומות בו זמנית"
+msgid "Edit document in multiple places at once."
+msgstr "עריכת מסמך במספר מקומות בו זמנית."
 
 #: plugins/multiedit/multiedit/appactivatable.py:44
 #: plugins/multiedit/multiedit/viewactivatable.py:1351
 msgid "Multi Edit Mode"
 msgstr "מצב עריכה מרובה"
-
-#: plugins/multiedit/multiedit.plugin.desktop.in.in:6
-msgid "Multi Edit"
-msgstr "עריכה מרובה"
 
 #: plugins/multiedit/multiedit/viewactivatable.py:317
 msgid "Added edit point…"
@@ -355,18 +209,15 @@ msgid "Align edit points with additional space"
 msgstr "יישור נקודות העריכה ברווחים נוספים"
 
 #: plugins/sessionsaver/sessionsaver/appactivatable.py:55
-#| msgid "_Manage saved sessions..."
 msgid "_Manage Saved Sessions…"
 msgstr "_ניהול ההפעלות השמורות…"
 
 #: plugins/sessionsaver/sessionsaver/appactivatable.py:58
-#| msgid "Saved Sessions"
 msgid "_Save Session…"
 msgstr "_שמירה הפעלה…"
 
 #: plugins/sessionsaver/sessionsaver/appactivatable.py:64
 #, python-brace-format
-#| msgid "Recover '%s' session"
 msgid "Recover “{0}” Session"
 msgstr "שחזור ההפעלה „{0}”"
 
@@ -379,8 +230,8 @@ msgid "Session Saver"
 msgstr "שומר ההפעלות"
 
 #: plugins/sessionsaver/sessionsaver.plugin.desktop.in.in:7
-msgid "Save and restore your working sessions"
-msgstr "שמירה ושחזור של ההפעלות הפועלות שלך"
+msgid "Save and restore your working sessions."
+msgstr "שמירה ושחזור של ההפעלות הפועלות שלך."
 
 #: plugins/sessionsaver/sessionsaver/ui/sessionsaver.ui:8
 msgid "Save session"
@@ -400,50 +251,25 @@ msgid "Smart Spaces"
 msgstr "מרווחים חכמים"
 
 #: plugins/smartspaces/gedit-smartspaces.metainfo.xml.in:7
-#| msgid ""
-#| "Allow to unindent like if you were using tabs while you're using spaces"
-msgid "Allow to unindent like if you were using tabs while you’re using spaces"
-msgstr "מאפשר ביטול הזחה גם אם השתמשת בטאבים בעת שימוש ברווחים"
-
 #: plugins/smartspaces/smartspaces.plugin.desktop.in.in:6
-#| msgid "Forget you're not using tabulations."
 msgid "Forget you’re not using tabulations."
 msgstr "לשכוח שאין לך שימוש בטאבים."
 
-#: plugins/synctex/gedit-synctex.metainfo.xml.in:6
-#: plugins/synctex/synctex.plugin.desktop.in.in:6
-msgid "SyncTeX"
-msgstr "SyncTeX"
-
-#: plugins/synctex/gedit-synctex.metainfo.xml.in:7
-msgid "Synchronize between LaTeX and PDF with gedit and evince"
-msgstr "תאום בין LaTeX ו־PDF עם gedit ו־evince."
-
-#: plugins/synctex/synctex.plugin.desktop.in.in:7
-msgid "Synchronize between LaTeX and PDF with gedit and evince."
-msgstr "תאום בין LaTeX ו־PDF עם gedit ו־evince."
-
-#: plugins/synctex/synctex/synctex.py:342
-msgid "Forward Search"
-msgstr "חיפוש קדימה"
-
 #: plugins/terminal/gedit-terminal.metainfo.xml.in:6
-#: plugins/terminal/terminal.py:313
-msgid "Terminal"
-msgstr "מסוף"
+#: plugins/terminal/terminal.plugin.desktop.in.in:6
+msgid "Embedded Terminal"
+msgstr "מסוף מוטמע"
 
 #: plugins/terminal/gedit-terminal.metainfo.xml.in:7
-msgid "A simple terminal widget accessible from the bottom panel"
-msgstr "יישומון מסוף פשוט הנגיש מהלוח התחתון."
+#: plugins/terminal/terminal.plugin.desktop.in.in:7
+msgid "Embed a terminal in the bottom panel."
+msgstr "הטמעת מסוף בלוח התחתון."
 
 #: plugins/terminal/org.gnome.gedit.plugins.terminal.gschema.xml:16
 msgid "Whether to silence terminal bell"
 msgstr "Whether to silence terminal bell"
 
 #: plugins/terminal/org.gnome.gedit.plugins.terminal.gschema.xml:17
-#| msgid ""
-#| "If true, don't make a noise when applications send the escape sequence "
-#| "for the terminal bell."
 msgid ""
 "If true, don’t make a noise when applications send the escape sequence for "
 "the terminal bell."
@@ -456,10 +282,6 @@ msgid "Number of lines to keep in scrollback"
 msgstr "Number of lines to keep in scrollback"
 
 #: plugins/terminal/org.gnome.gedit.plugins.terminal.gschema.xml:25
-#| msgid ""
-#| "Number of scrollback lines to keep around. You can scroll back in the "
-#| "terminal by this number of lines; lines that don't fit in the scrollback "
-#| "are discarded. If scrollback-unlimited is true, this value is ignored."
 msgid ""
 "Number of scrollback lines to keep around. You can scroll back in the "
 "terminal by this number of lines; lines that don’t fit in the scrollback are "
@@ -492,14 +314,10 @@ msgid "If true, pressing a key jumps the scrollbar to the bottom."
 msgstr "If true, pressing a key jumps the scrollbar to the bottom."
 
 #: plugins/terminal/org.gnome.gedit.plugins.terminal.gschema.xml:53
-#| msgid "Whether to scroll to the bottom when there's new output"
 msgid "Whether to scroll to the bottom when there’s new output"
 msgstr "Whether to scroll to the bottom when there’s new output"
 
 #: plugins/terminal/org.gnome.gedit.plugins.terminal.gschema.xml:54
-#| msgid ""
-#| "If true, whenever there's new output the terminal will scroll to the "
-#| "bottom."
 msgid ""
 "If true, whenever there’s new output the terminal will scroll to the bottom."
 msgstr ""
@@ -510,9 +328,6 @@ msgid "Default color of text in the terminal"
 msgstr "Default color of text in the terminal"
 
 #: plugins/terminal/org.gnome.gedit.plugins.terminal.gschema.xml:62
-#| msgid ""
-#| "Default color of text in the terminal, as a color specification (can be "
-#| "HTML-style hex digits, or a color name such as \"red\")."
 msgid ""
 "Default color of text in the terminal, as a color specification (can be HTML-"
 "style hex digits, or a color name such as “red”)."
@@ -525,9 +340,6 @@ msgid "Default color of terminal background"
 msgstr "Default color of terminal background"
 
 #: plugins/terminal/org.gnome.gedit.plugins.terminal.gschema.xml:71
-#| msgid ""
-#| "Default color of terminal background, as a color specification (can be "
-#| "HTML-style hex digits, or a color name such as \"red\")."
 msgid ""
 "Default color of terminal background, as a color specification (can be HTML-"
 "style hex digits, or a color name such as “red”)."
@@ -540,10 +352,6 @@ msgid "Palette for terminal applications"
 msgstr "Palette for terminal applications"
 
 #: plugins/terminal/org.gnome.gedit.plugins.terminal.gschema.xml:95
-#| msgid ""
-#| "Terminals have a 16-color palette that applications inside the terminal "
-#| "can use. This is that palette, in the form of a colon-separated list of "
-#| "color names. Color names should be in hex format e.g. \"#FF00FF\""
 msgid ""
 "Terminals have a 16-color palette that applications inside the terminal can "
 "use. This is that palette, in the form of a colon-separated list of color "
@@ -570,9 +378,6 @@ msgid "Whether to blink the cursor"
 msgstr "Whether to blink the cursor"
 
 #: plugins/terminal/org.gnome.gedit.plugins.terminal.gschema.xml:115
-#| msgid ""
-#| "The possible values are \"system\" to use the global cursor blinking "
-#| "settings, or \"on\" or \"off\" to set the mode explicitly."
 msgid ""
 "The possible values are “system” to use the global cursor blinking settings, "
 "or “on” or “off” to set the mode explicitly."
@@ -585,9 +390,6 @@ msgid "The cursor appearance"
 msgstr "The cursor appearance"
 
 #: plugins/terminal/org.gnome.gedit.plugins.terminal.gschema.xml:123
-#| msgid ""
-#| "The possible values are \"block\" to use a block cursor, \"ibeam\" to use "
-#| "a vertical line cursor, or \"underline\" to use an underline cursor."
 msgid ""
 "The possible values are “block” to use a block cursor, “ibeam” to use a "
 "vertical line cursor, or “underline” to use an underline cursor."
@@ -600,9 +402,6 @@ msgid "Whether to use the system font"
 msgstr "Whether to use the system font"
 
 #: plugins/terminal/org.gnome.gedit.plugins.terminal.gschema.xml:131
-#| msgid ""
-#| "If true, the terminal will use the desktop-global standard font if it's "
-#| "monospace (and the most similar font it can come up with otherwise)."
 msgid ""
 "If true, the terminal will use the desktop-global standard font if it’s "
 "monospace (and the most similar font it can come up with otherwise)."
@@ -615,31 +414,26 @@ msgid "Font"
 msgstr "גופן"
 
 #: plugins/terminal/org.gnome.gedit.plugins.terminal.gschema.xml:140
-#| msgid ""
-#| "A Pango font name. Examples are \"Sans 12\" or \"Monospace Bold 14\"."
 msgid "A Pango font name. Examples are “Sans 12” or “Monospace Bold 14”."
 msgstr "A Pango font name. Examples are “Sans 12” or “Monospace Bold 14”."
 
-#: plugins/terminal/terminal.plugin.desktop.in.in:6
-msgid "Embedded Terminal"
-msgstr "מסוף מוטמע"
+#: plugins/terminal/terminal.py:342
+msgid "Terminal"
+msgstr "מסוף"
 
-#: plugins/terminal/terminal.plugin.desktop.in.in:7
-msgid "Embed a terminal in the bottom pane."
-msgstr "הטמעת מסוף בחלונית התחתונה."
-
-#: plugins/terminal/terminal.py:334
+#: plugins/terminal/terminal.py:365
 msgid "C_hange Directory"
 msgstr "ה_חלפת תיקייה"
 
 #: plugins/textsize/gedit-textsize.metainfo.xml.in:6
-msgid "Text size"
+#: plugins/textsize/textsize.plugin.desktop.in.in:6
+msgid "Text Size"
 msgstr "גודל הטקסט"
 
 #: plugins/textsize/gedit-textsize.metainfo.xml.in:7
 #: plugins/textsize/textsize.plugin.desktop.in.in:7
-msgid "Easily increase and decrease the text size"
-msgstr "הגדלה והקטנה של הטקסט בקלות"
+msgid "Easily increase and decrease the text size."
+msgstr "הגדלה והקטנה של הטקסט בקלות."
 
 #: plugins/textsize/textsize/__init__.py:53
 msgid "_Normal size"
@@ -653,10 +447,6 @@ msgstr "ה_קטנת הטקסט"
 msgid "_Larger Text"
 msgstr "ה_גדלת הטקסט"
 
-#: plugins/textsize/textsize.plugin.desktop.in.in:6
-msgid "Text Size"
-msgstr "גודל הטקסט"
-
 #: plugins/wordcompletion/gedit-word-completion-configure.ui:18
 msgid "Interactive completion"
 msgstr "השלמה הִדודית"
@@ -666,13 +456,14 @@ msgid "Minimum word size:"
 msgstr "גודל מילה מזערי:"
 
 #: plugins/wordcompletion/gedit-wordcompletion.metainfo.xml.in:6
-msgid "Word completion"
+#: plugins/wordcompletion/wordcompletion.plugin.desktop.in.in:5
+msgid "Word Completion"
 msgstr "השלמת מילים"
 
 #: plugins/wordcompletion/gedit-wordcompletion.metainfo.xml.in:7
-msgid ""
-"Propose automatic completion using words already present in the document"
-msgstr "מציע השלמה אוטומטית בשימוש מילים שכבר מופיעות במסמך"
+#: plugins/wordcompletion/wordcompletion.plugin.desktop.in.in:6
+msgid "Auto-completion using words already present in open documents."
+msgstr "מציע השלמה אוטומטית בשימוש מילים שכבר מופיעות במסמך."
 
 #: plugins/wordcompletion/gedit-word-completion-plugin.c:181
 msgid "Document Words"
@@ -694,13 +485,154 @@ msgstr "Minimum Word Size"
 msgid "The minimum word size to complete."
 msgstr "The minimum word size to complete."
 
-#: plugins/wordcompletion/wordcompletion.plugin.desktop.in.in:5
-msgid "Word Completion"
-msgstr "השלמת מילים"
+#~ msgid "Automatically add a closing bracket when you insert one"
+#~ msgstr "הוספה אוטומטית של סוגר סוגר כאשר אחד מוכנס"
 
-#: plugins/wordcompletion/wordcompletion.plugin.desktop.in.in:6
-msgid "Word completion using the completion framework"
-msgstr "השלמת מילים באמצעות תשתית ההשלמה"
+#~ msgid "Charmap"
+#~ msgstr "מפת תווים"
+
+#~ msgid "Select characters from a character map"
+#~ msgstr "בחירת תווים ממפת תווים"
+
+#~ msgid "Comment or uncomment blocks of code"
+#~ msgstr "סימון או ביטול סימון כהערה של קוד"
+
+#~ msgid "Color picker"
+#~ msgstr "בוחר צבע"
+
+#~ msgid "Select and insert a color from a dialog (for HTML, CSS, PHP)"
+#~ msgstr "בחירה והכנסת צבא מתיבת דו־שיח (עבור HTML, CSS, PHP)"
+
+#~ msgid "Color Scheme Editor"
+#~ msgstr "עורך ערכת צבע"
+
+#~ msgid "Source code color scheme editor"
+#~ msgstr "עורך ערכת צבעי קוד מקור"
+
+#~ msgid "Create and edit the color scheme used for syntax highlighting"
+#~ msgstr "יצירה ועריכת ערכת צבעים המשמשת עבור הדגשת תחביר"
+
+#~ msgid "There was a problem saving the scheme"
+#~ msgstr "ישנה בעיה בשמירה הערכה"
+
+#~ msgid ""
+#~ "You have chosen to create a new scheme\n"
+#~ "but the Name or ID you are using is being used already.\n"
+#~ "\n"
+#~ "Please make sure to choose a Name and ID that are not already in use.\n"
+#~ msgstr ""
+#~ "בחרת ליצור ערכה חדשה,\n"
+#~ "אך השם או המזהה שבחרת כבר נמצאים בשימוש.\n"
+#~ "\n"
+#~ "נא לוודא בחירת שם ומזהה שאינם בשימוש.\n"
+
+#~ msgid ""
+#~ "You do not have permission to overwrite the scheme you have chosen.\n"
+#~ "Instead a copy will be created.\n"
+#~ "\n"
+#~ "Please make sure to choose a Name and ID that are not already in use.\n"
+#~ msgstr ""
+#~ "אין לך את ההרשאות לדרוס את הערכה הנבחרת.\n"
+#~ "במקום זאת יווצר עותק לערכה.\n"
+#~ "\n"
+#~ "נא לוודא בחירת שם ומזהה שאינם בשימוש.\n"
+
+#~ msgid "There was a problem opening the file"
+#~ msgstr "ארעה שגיאה בפתיחת הקובץ"
+
+#~ msgid ""
+#~ "You appear to have schemes with the same IDs in different directories\n"
+#~ msgstr "נראה כי יש לך ערכות עם אותו מזהה בתיקיות שונות\n"
+
+#~ msgid "Bold"
+#~ msgstr "מודגש"
+
+#~ msgid "Italic"
+#~ msgstr "נטוי"
+
+#~ msgid "Underline"
+#~ msgstr "קו תחתי"
+
+#~ msgid "Strikethrough"
+#~ msgstr "קו חותך"
+
+#~ msgid "Pick the background color"
+#~ msgstr "בחירת צבע הרקע"
+
+#~ msgid "Pick the foreground color"
+#~ msgstr "בחירת צבע החזית"
+
+#~ msgid "_Background"
+#~ msgstr "_רקע"
+
+#~ msgid "_Foreground"
+#~ msgstr "_חזית"
+
+#~| msgid "_Clear "
+#~ msgid "_Clear"
+#~ msgstr "_ניקוי"
+
+#~ msgid "Name"
+#~ msgstr "שם"
+
+#~ msgid "ID"
+#~ msgstr "מזהה"
+
+#~ msgid "Description"
+#~ msgstr "תיאור"
+
+#~ msgid "Author"
+#~ msgstr "יוצר"
+
+#~ msgid "Sample"
+#~ msgstr "דוגמה"
+
+#~ msgid "Draw spaces"
+#~ msgstr "ציור רווחים"
+
+#~ msgid "Draw Spaces and Tabs"
+#~ msgstr "ציור רווחים וטאבים"
+
+#~ msgid ""
+#~ "Use git information to display which lines and files changed since last "
+#~ "commit"
+#~ msgstr "שימוש במידע git להצגת שורות וקבצים ששונו מההגשה האחרונה"
+
+#~ msgid "Join or split multiple lines through Ctrl+J and Ctrl+Shift+J"
+#~ msgstr "צירוף או פיצול שורות מרובות באמצעות Ctrl+J ו־Ctrl+Shift+J"
+
+#~ msgid "Multi edit"
+#~ msgstr "עריכה מרובה"
+
+#~| msgid ""
+#~| "Allow to unindent like if you were using tabs while you're using spaces"
+#~ msgid ""
+#~ "Allow to unindent like if you were using tabs while you’re using spaces"
+#~ msgstr "מאפשר ביטול הזחה גם אם השתמשת בטאבים בעת שימוש ברווחים"
+
+#~ msgid "SyncTeX"
+#~ msgstr "SyncTeX"
+
+#~ msgid "Synchronize between LaTeX and PDF with gedit and evince"
+#~ msgstr "תאום בין LaTeX ו־PDF עם gedit ו־evince."
+
+#~ msgid "Synchronize between LaTeX and PDF with gedit and evince."
+#~ msgstr "תאום בין LaTeX ו־PDF עם gedit ו־evince."
+
+#~ msgid "Forward Search"
+#~ msgstr "חיפוש קדימה"
+
+#~ msgid "A simple terminal widget accessible from the bottom panel"
+#~ msgstr "יישומון מסוף פשוט הנגיש מהלוח התחתון."
+
+#~ msgid "Text size"
+#~ msgstr "גודל הטקסט"
+
+#~ msgid "Word completion"
+#~ msgstr "השלמת מילים"
+
+#~ msgid "Word completion using the completion framework"
+#~ msgstr "השלמת מילים באמצעות תשתית ההשלמה"
 
 #~ msgid "Commander Mode"
 #~ msgstr "מצב פיקוד"
