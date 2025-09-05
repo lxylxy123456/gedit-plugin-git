@@ -1,6 +1,6 @@
 project(
   'gedit-plugins', 'c',
-  version: '48.alpha',
+  version: '48.1',
   meson_version: '>= 0.57'
 )
 
@@ -41,21 +41,9 @@ configure_file(
 # Enabled/disabled C/Python plugins
 
 c_plugins = [
-  'bookmarks',
-  'drawspaces',
-  'smartspaces',
-  'wordcompletion',
 ]
 python_plugins = [
-  'bracketcompletion',
-  'charmap',
-  'codecomment',
-  'colorpicker',
   'git',
-  'joinlines',
-  'multiedit',
-  'sessionsaver',
-  'terminal',
 ]
 
 enabled_c_plugins = []
